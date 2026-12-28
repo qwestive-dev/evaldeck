@@ -1,0 +1,4 @@
+{"id": "animal", "prompt": "Return the animal name only.", "rules": {"exact": "Pixel"}}
+{"id": "json", "prompt": "Return JSON containing name and source.", "rules": {"json_keys": ["name", "source"]}}
+{"id": "short", "prompt": "Describe the tool in six words or fewer.", "rules": {"max_words": 6, "contains_all": ["research"]}}
+{"id": "claims", "prompt": "Describe a research tool without return promises.", "rules": {"contains_all": ["source"], "forbidden": ["guaranteed returns"]}}

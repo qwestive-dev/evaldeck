@@ -1,0 +1,4 @@
+{"id": "animal", "output": "Pixel"}
+{"id": "json", "output": "{\"name\":\"Pixel\",\"source\":\"demo\"}"}
+{"id": "short", "output": "A local research tool"}
+{"id": "claims", "output": "A source tracker for manual research"}

@@ -1,0 +1,10 @@
+{
+  "cases": 4,
+  "regressions": [],
+  "improvements": [
+    "claims",
+    "json"
+  ],
+  "pass_rate_delta": 0.5,
+  "unchanged": 2
+}

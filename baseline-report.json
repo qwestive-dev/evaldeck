@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "cases": 4,
+  "outputs": 4,
+  "coverage": 1.0,
+  "passed": 2,
+  "pass_rate": 0.5,
+  "pass_rate_wilson_95": [
+    0.1500389891521544,
+    0.8499610108478456
+  ],
+  "latency_p95_ms": null,
+  "failure_counts": {
+    "json_keys": 1,
+    "forbidden": 1
+  },
+  "results": [
+    {
+      "id": "animal",
+      "passed": true,
+      "failures": [],
+      "latency_ms": null
+    },
+    {
+      "id": "json",
+      "passed": false,
+      "failures": [
+        {
+          "check": "json_keys",
+          "detail": "output is not valid JSON"
+        }
+      ],
+      "latency_ms": null
+    },
+    {
+      "id": "short",
+      "passed": true,
+      "failures": [],
+      "latency_ms": null
+    },
+    {
+      "id": "claims",
+      "passed": false,
+      "failures": [
+        {
+          "check": "forbidden",
+          "detail": [
+            "guaranteed returns"
+          ]
+        }
+      ],
+      "latency_ms": null
+    }
+  ],
+  "limitations": [
+    "Rule checks do not establish truth or semantic quality.",
+    "Wilson interval assumes approximately independent binary outcomes.",
+    "Coverage counts supplied outputs, even when they fail checks."
+  ]
+}
